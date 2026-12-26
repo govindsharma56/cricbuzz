@@ -8,7 +8,7 @@ const AdminButton=()=> {
 
   const bowl = async () => {
     try {
-      let response=await axios.post('http://localhost:3000/api/matches/demo/simulate',{}, {
+      let response=await axios.post('https://krikbuzz-backend-csw8.onrender.com/api/matches/demo/simulate',{}, {
         headers: { Authorization: `Bearer ${token}` },
       });
         setLoading(true)
