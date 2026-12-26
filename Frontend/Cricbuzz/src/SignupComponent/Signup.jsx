@@ -2,7 +2,7 @@ import React from 'react'
 import './Signup.css';
 import { useState } from 'react';
 import axios from 'axios'
-import { ToastContainer, toast } from 'react-toastify';
+import { toast } from 'react-toastify';
 import { useNavigate } from 'react-router-dom';
 const Signup = () => {
       let navigate=useNavigate();
@@ -31,7 +31,6 @@ const Signup = () => {
           }
   return (
     <div className="signup">
-      <ToastContainer/>
       <header>
         <h1>Krikbuzz Live</h1>
         <p>Please Register to watch match live</p>

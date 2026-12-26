@@ -6,8 +6,8 @@ import Chat from '../ChatComponent/Chat';
 import Ask from '../AskComponent/Ask';
 import AdminButton from '../AdminButton';
 import { Link } from 'react-router-dom';
-
-      import { useNavigate } from 'react-router-dom';
+import { toast } from 'react-toastify';
+import { useNavigate } from 'react-router-dom';
 const Scoreboard = () => {
     let[match,setMatch]=useState();
     const [balls, setBalls] = useState([]);
@@ -17,14 +17,12 @@ const Scoreboard = () => {
                  let res=await axios.get('https://krikbuzz-backend-csw8.onrender.com/api/matches');
                       setMatch(res.data.matches);
            } catch (error) {
-                  
-                 console.log(error.message);
+                toast.error(error.response?.data?.message || error.message);
            }
       }
     useEffect(()=>{
       getdata();
     },[])
-    
      useEffect(()=>{
         const ws = new WebSocket('wss://krikbuzz-backend-csw8.onrender.com/ws?matchId=demo&since=0');
         ws.onmessage=(e)=>{
@@ -53,7 +51,6 @@ const Scoreboard = () => {
             Predict next over
         </button></Link>
          <button onClick={leaderBoard}>LeaderBoard</button>
-        
     </div>
     <div className="board">
         <header>

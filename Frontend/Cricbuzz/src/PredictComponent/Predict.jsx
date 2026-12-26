@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react'
 import './Predict.css'
 import { useLocation } from 'react-router-dom';
 import axios from 'axios';
+ 
 const Predict = () => {
     let [budget, setBucket] = useState('');
     let [Over, Setover] = useState('')

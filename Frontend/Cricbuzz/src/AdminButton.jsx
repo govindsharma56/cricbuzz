@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import axios from 'axios';
-
+import { toast } from 'react-toastify';
 const AdminButton=()=> {
      let[loading,setLoading]=useState(false);
 
@@ -12,7 +12,7 @@ const AdminButton=()=> {
         headers: { Authorization: `Bearer ${token}` },
       });
         setLoading(true)
-        alert(response.data.message)
+        toast(response.data.message)
         setLoading(false)
     } catch (error) {
         console.log('nhi chal rhi api',error)

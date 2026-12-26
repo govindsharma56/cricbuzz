@@ -21,7 +21,7 @@ const Login= () =>  {
                         localStorage.setItem('token', res.data.token);
                         navigate('/') 
                       } catch (error) {
-                             toast.error(error.message)
+                             toast.error(error.response?.data?.message || error.message)
                       }
 
                  }
@@ -29,7 +29,6 @@ const Login= () =>  {
 
   return (
     <div className="signup">
-        <ToastContainer/>
       <header>
         <h1>Krikbuzz Live</h1>
         <p>Login karke match join karo</p>
