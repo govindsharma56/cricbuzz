@@ -8,6 +8,8 @@ const Predict = () => {
     const location = useLocation();
       const [message, setMessage] = useState('');
     const { innings, over } = location.state || {};
+       console.log(innings)
+       console.log(over)
     let token = localStorage.getItem('token')
     async function handlePredict() {
         try {
@@ -30,11 +32,6 @@ const Predict = () => {
               console.log(error.message)
         }
     }
-    useEffect(()=>{
-       handlePredict();
-    },[innings])
-
-
     return (
         <div>
             <div className="predictionContainer">
