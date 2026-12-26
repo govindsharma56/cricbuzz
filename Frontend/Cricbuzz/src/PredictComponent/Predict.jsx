@@ -12,7 +12,7 @@ const Predict = () => {
     async function handlePredict() {
         try {
             let response = await axios.post(
-                'http://localhost:3000/api/matches/demo/predictions',
+                'https://krikbuzz-backend-csw8.onrender.com/api/matches/demo/predictions',
                 {
                     innings,
                     over: Math.floor(over) + 1,

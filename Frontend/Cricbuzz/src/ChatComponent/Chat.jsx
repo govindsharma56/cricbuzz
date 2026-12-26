@@ -10,7 +10,7 @@ const Chat=()=>{
       async function handleSubmit(e){
           e.preventDefault()
           try {
-               let response=await axios.post('http://localhost:3000/api/matches/demo/chat',{
+               let response=await axios.post('https://krikbuzz-backend-csw8.onrender.com/api/matches/demo/chat',{
                  message:msg
                },{
         headers: {
@@ -27,7 +27,7 @@ const Chat=()=>{
           }
       }
       useEffect(() => {
-    const ws = new WebSocket('ws://localhost:3000/ws?matchId=demo&since=0');
+    const ws = new WebSocket('wss://krikbuzz-backend-csw8.onrender.com/ws?matchId=demo&since=0');
            
           ws.onopen = () => {
         console.log("Chat WebSocket Connected");

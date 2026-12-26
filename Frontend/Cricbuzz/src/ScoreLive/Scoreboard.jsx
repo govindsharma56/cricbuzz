@@ -14,7 +14,7 @@ const Scoreboard = () => {
     const navigate = useNavigate();
       async function getdata(){
            try {
-                 let res=await axios.get('http://localhost:3000/api/matches');
+                 let res=await axios.get('https://krikbuzz-backend-csw8.onrender.com/api/matches');
                       setMatch(res.data.matches);
            } catch (error) {
                   
@@ -26,7 +26,7 @@ const Scoreboard = () => {
     },[])
     
      useEffect(()=>{
-        const ws = new WebSocket('ws://localhost:3000/ws?matchId=demo&since=0');
+        const ws = new WebSocket('wss://krikbuzz-backend-csw8.onrender.com/ws?matchId=demo&since=0');
         ws.onmessage=(e)=>{
             const ball=JSON.parse(e.data);
             if (ball.type !== 'ball') return;

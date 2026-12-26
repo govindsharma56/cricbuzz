@@ -18,7 +18,7 @@ const Ask = () => {
              e.preventDefault();
              setloading(true);
              try {
-                  let response=await axios.post('http://localhost:3000/api/matches/demo/ask',{
+                  let response=await axios.post('https://krikbuzz-backend-csw8.onrender.com/api/matches/demo/ask',{
                       question
                   },{
                     headers: {

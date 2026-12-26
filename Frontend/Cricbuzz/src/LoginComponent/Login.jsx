@@ -11,7 +11,7 @@ const Login= () =>  {
                 e.preventDefault();
                   if(email && password){
                               try {
-                            let res=await axios.post('http://localhost:3000/api/auth/login',{
+                            let res=await axios.post('https://krikbuzz-backend-csw8.onrender.com/api/auth/login',{
                             email:email,
                             password:password,
                          

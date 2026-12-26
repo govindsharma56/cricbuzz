@@ -8,7 +8,7 @@ const Leader = () => {
          let[players,setPlayer]=useState([]);
              async function getdata(){
                    try {
-                    let response=await axios.get('http://localhost:3000/api/matches/demo/leaderboard')
+                    let response=await axios.get('https://krikbuzz-backend-csw8.onrender.com/api/matches/demo/leaderboard')
                   setPlayer(response.data.message);
                    } catch (error) {
                           console.log(error.message);
