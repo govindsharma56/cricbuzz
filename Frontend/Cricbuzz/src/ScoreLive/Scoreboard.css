@@ -1,0 +1,97 @@
+/* Main page */
+.pageContainer {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Admin button */
+.adminAction {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+/* Main layout */
+.parentContainer {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    width: 100%;
+}
+
+/* Scoreboard */
+.board {
+    width: 600px;
+    flex-shrink: 0;
+    font-family: system-ui, sans-serif;
+}
+
+.board header {
+    background: #0b5d3b;
+    color: #fff;
+    padding: 24px;
+}
+
+.board h1 {
+    margin: 6px 0;
+    font-size: 56px;
+}
+
+.board header p {
+    margin: 0;
+}
+
+.board ul {
+    list-style: none;
+    padding: 0 24px;
+}
+
+.board li {
+    display: flex;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px solid #8884;
+}
+
+.board li span {
+    flex: 1;
+}
+
+.board li.wicket {
+    color: #d32f4a;
+}
+
+.board ul.feed {
+    height: 300px;
+    overflow-y: auto;
+}
+
+/* Fan Chat */
+.chatContainer {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Fan Ask */
+.askContainer {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .parentContainer {
+        flex-direction: column;
+    }
+
+    .board {
+        width: 100%;
+    }
+
+    .askContainer {
+        width: 100%;
+    }
+}

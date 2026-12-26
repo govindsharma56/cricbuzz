@@ -1,0 +1,10 @@
+.signup { max-width: 390px; margin: 0 auto; background: #f3f7f4; color: #10241b; font-family: system-ui, sans-serif; }
+.signup header { background: #0b5d3b; color: #fff; padding: 56px 24px 28px; }
+.signup h1 { margin: 0; font-size: 30px; }
+.signup header p { margin: 8px 0 0; }
+.signup form { display: flex; flex-direction: column; gap: 6px; padding: 28px 24px; }
+.signup label { font-weight: 600; margin-top: 12px; }
+.signup input, .signup select { height: 48px; box-sizing: border-box; width: 100%; padding: 0 14px; border: 1px solid #6b7f74; border-radius: 8px; font: inherit; background: #fff; color: #10241b; }
+.signup button { height: 50px; margin-top: 18px; border: 0; border-radius: 8px; background: #0b5d3b; color: #fff; font: inherit; font-weight: 700; }
+.signup a { color: #0b5d3b; }
+.switch { text-align: center; }

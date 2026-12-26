@@ -1,0 +1,217 @@
+.leaderboardPage {
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 20px;
+    font-family: system-ui, sans-serif;
+    color: #222;
+}
+
+.leaderboardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.leaderboardHeader h1 {
+    margin: 0;
+    font-size: 32px;
+    color: #0b5d3b;
+}
+
+.leaderboardHeader p {
+    color: #777;
+    margin-top: 5px;
+}
+
+.liveBadge {
+    background: #e4f6ec;
+    color: #0b8f50;
+    padding: 9px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.overSummary {
+    background: #0b5d3b;
+    color: white;
+    padding: 24px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+}
+
+.overSummary h3 {
+    margin: 0 0 22px;
+}
+
+.overDetails {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.overDetails span {
+    font-size: 11px;
+    opacity: 0.8;
+    letter-spacing: 1px;
+}
+
+.overDetails h2 {
+    margin: 8px 0 0;
+    font-size: 25px;
+}
+
+.leaderboardCard {
+    background: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 4px 18px #00000008;
+}
+
+.leaderboardTitle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.leaderboardTitle h2 {
+    margin: 0;
+    color: #0b5d3b;
+}
+
+.leaderboardTitle span {
+    color: #d49b16;
+    font-weight: 700;
+}
+
+.topPlayers {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.topPlayer {
+    flex: 1;
+    text-align: center;
+    padding: 20px 10px;
+    border-radius: 14px;
+    background: #f5f8f6;
+}
+
+.rank1 {
+    background: #fff8df;
+    transform: translateY(-12px);
+    border: 1px solid #f1d77b;
+}
+
+.rank2 {
+    background: #f1f3f5;
+}
+
+.rank3 {
+    background: #fff0e5;
+}
+
+.playerRank {
+    font-size: 28px;
+}
+
+.playerAvatar {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #0b5d3b;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    font-weight: bold;
+    margin: 12px auto;
+}
+
+.topPlayer h3 {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.topPlayer strong {
+    color: #0b8f50;
+}
+
+.rankingList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.rankingRow {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 13px;
+    background: #f8faf9;
+    border-radius: 10px;
+}
+
+.rankNumber {
+    font-weight: bold;
+    color: #777;
+    width: 30px;
+}
+
+.smallAvatar {
+    width: 38px;
+    height: 38px;
+    font-size: 16px;
+    margin: 0;
+}
+
+.rankingRow strong {
+    flex: 1;
+    font-size: 14px;
+}
+
+.playerPoints {
+    color: #0b8f50;
+    font-weight: 700;
+}
+
+@media (max-width: 600px) {
+    .leaderboardPage {
+        padding: 12px;
+    }
+
+    .leaderboardHeader h1 {
+        font-size: 23px;
+    }
+
+    .topPlayers {
+        gap: 7px;
+    }
+
+    .topPlayer {
+        padding: 12px 5px;
+    }
+
+    .topPlayer h3 {
+        font-size: 11px;
+    }
+
+    .topPlayer strong {
+        font-size: 12px;
+    }
+
+    .overDetails h2 {
+        font-size: 19px;
+    }
+
+    .overSummary {
+        padding: 18px 10px;
+    }
+}

@@ -1,0 +1,7 @@
+.chat { max-width: 600px; margin: 20px auto; padding: 0 16px; font-family: system-ui, sans-serif; }
+.chat h2 { font-size: 18px; }
+.chat ul { list-style: none; padding: 0; max-height: 240px; overflow-y: auto; }
+.chat li { display: flex; flex-direction: column; padding: 8px 12px; margin-bottom: 8px; background: #8882; border-radius: 10px; }
+.chat form { display: flex; gap: 8px; }
+.chat input { flex: 1; min-width: 0; padding: 10px; border: 1px solid #8886; border-radius: 8px; font: inherit; }
+.chat button { padding: 10px 16px; border: 0; border-radius: 8px; background: #0b5d3b; color: #fff; }

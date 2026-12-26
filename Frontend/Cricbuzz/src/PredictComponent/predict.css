@@ -1,0 +1,168 @@
+.predictionContainer {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 22px;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.predictionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 16px;
+}
+
+.predictionHeader h2 {
+  margin: 0;
+  font-size: 21px;
+  color: #123d2b;
+}
+
+.predictionHeader p {
+  margin: 5px 0 0;
+  font-size: 13px;
+  color: #888;
+}
+
+.predictionBadge {
+  background: #e6f5eb;
+  color: #087443;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.predictionInfo {
+  display: flex;
+  justify-content: space-between;
+  background: #f5f8f6;
+  padding: 16px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.infoLabel {
+  font-size: 10px;
+  color: #888;
+  font-weight: 700;
+}
+
+.predictionInfo h3 {
+  margin: 5px 0 0;
+  color: #0b5d3b;
+  font-size: 22px;
+}
+
+.predictionQuestion {
+  margin-bottom: 18px;
+}
+
+.predictionQuestion h3 {
+  font-size: 16px;
+  color: #222;
+  margin-bottom: 5px;
+}
+
+.predictionQuestion p {
+  font-size: 12px;
+  color: #888;
+}
+
+.predictionOptions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.predictionOption {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px;
+  background: #fff;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 12px;
+  cursor: pointer;
+  text-align: left;
+  transition: 0.2s ease;
+}
+
+.predictionOption:hover {
+  border-color: #0b8a55;
+  background: #f0faf4;
+  transform: translateY(-2px);
+}
+
+.optionIcon {
+  font-size: 25px;
+}
+
+.predictionOption strong {
+  flex: 1;
+  font-size: 14px;
+  color: #222;
+}
+
+.predictionOption small {
+  color: #888;
+  font-size: 11px;
+}
+
+.submitPrediction {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 10px;
+  background: #0b5d3b;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.submitPrediction:hover {
+  background: #087443;
+}
+
+.predictionFooter {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 18px;
+  padding: 12px;
+  background: #fff9e9;
+  border-radius: 9px;
+}
+
+.predictionFooter p {
+  font-size: 11px;
+  color: #80631e;
+  margin: 0;
+}
+.successMessage {
+    color: #0b8f50;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 12px;
+}
+
+@media (max-width: 480px) {
+  .predictionContainer {
+    padding: 15px;
+  }
+
+  .predictionOption {
+    padding: 12px;
+  }
+
+  .predictionOption small {
+    font-size: 10px;
+  }
+}
