@@ -17,7 +17,7 @@ initSocket(server);
 connectDB();
 startSimulator();
 app.use(cors({
-    origin: 'http://localhost:5173',
+    origin: 'lambent-moxie-bd1cf3.netlify.app',
     credentials: true
 }));
 app.use(express.json())
