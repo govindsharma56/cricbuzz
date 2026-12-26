@@ -80,6 +80,39 @@
     flex: 1;
     min-width: 0;
 }
+/* Action Buttons */
+.adminAction {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.adminAction button {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #0b5d3b;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+}
+
+.adminAction button:hover {
+    background: #08472d;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.18);
+}
+
+.adminAction button:active {
+    transform: scale(0.97);
+}
+
 
 /* Responsive */
 @media (max-width: 900px) {
@@ -94,4 +127,13 @@
     .askContainer {
         width: 100%;
     }
+    .adminAction {
+justify-content: center;
+gap: 8px;
+}
+
+.adminAction button {
+    padding: 10px 14px;
+    font-size: 12px;
+}
 }
